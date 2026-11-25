@@ -123,7 +123,7 @@
       cssVar: '--v-busch',
       color: '#86eaa3',
       url: 'https://www.mlb.com/cardinals/schedule',
-      icon: 'marks/venues/mlb.com.png',
+      icon: 'marks/venues/cardinals.png',
       tm: { id: 'KovZpapBwe', match: 'busch stadium', fallbackUrl: 'https://www.mlb.com/cardinals/schedule', exclude: /parking|stadium tour|ballpark tour/i },
       alias: /busch stadium/i,
     },
