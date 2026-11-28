@@ -2360,6 +2360,108 @@
     "checked": "2026-11-23T00:42:54.023Z",
     "from": 32.6
    }
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Dallas Stars",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-dallas-stars-saint-louis-missouri-11-27-2026/event/060064EECE291B87",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NHLN",
+     "SN+",
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-20T19:52:27.611Z",
+    "from": 92.05
+   }
+  },
+  {
+   "venue": "Family Arena",
+   "title": "St. Louis Ambush vs Kansas City Comets",
+   "date": "2026-11-27",
+   "time": "17:05:00",
+   "url": "https://www.ticketmaster.com/st-louis-ambush-vs-kansas-city-saint-charles-missouri-11-27-2026/event/0600654A4534AD31",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-27T23:08:55.150Z",
+    "from": 37.05
+   }
+  },
+  {
+   "venue": "Red Flag",
+   "title": "Grand Theft - Anime Frékniq",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://www.redflagstl.com/shows/grand-theft-anime-frekniq-27-nov",
+   "type": "concert"
+  },
+  {
+   "venue": "The Factory",
+   "title": "Sabaton: Legends on Tour",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sabaton-legends-on-tour-saint-louis-missouri-11-27-2026/event/2100632BB3A10AC9",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-27T23:09:15.346Z",
+    "from": 55.35
+   }
+  },
+  {
+   "venue": "The Pageant",
+   "title": "The Urge",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-urge-saint-louis-missouri-11-27-2026/event/06006523D167E455",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-27T23:09:35.413Z",
+    "from": 55.94
+   }
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "One Way Traffic: Fourth Annual Second Helping",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://oldrockhouse.com/event/one-way-traffic-fourth-annual-second-helping/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "Ha Ha Tonka",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/ha-ha-tonka-27-nov",
+   "type": "concert"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Don Broco - Nightmare Tripping USA 2026",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/don-broco-nightmare-tripping-usa-2026-saint-louis-missouri-11-27-2026/event/060064FBC2D60CA5",
+   "type": "concert",
+   "tickets": {
+    "box": 238,
+    "resale": 5,
+    "checked": "2026-11-27T23:09:38.035Z",
+    "from": 30
+   }
   }
  ]
 }
