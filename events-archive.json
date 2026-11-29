@@ -2462,6 +2462,116 @@
     "checked": "2026-11-27T23:09:38.035Z",
     "from": 30
    }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Justin Willman",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.fabulousfox.com/events/detail/justin-willman",
+   "type": "arts"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Washington Capitals",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-washington-capitals-saint-louis-missouri-11-28-2026/event/060064EECE2F1B94",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-27T23:10:21.152Z",
+    "from": 66.64
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "MIND-BLOWN: A Comedy Magic Show",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/mind-blown-a-comedy-magic-show-the-duck-room-tickets-1981273165372?aff=oddtdtcreator&amp;keep_tld=true",
+   "type": "concert"
+  },
+  {
+   "venue": "Stifel Theatre",
+   "title": "Allman Betts Family Revival: A Decade Of Revival",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/allman-betts-family-revival-a-decade-saint-louis-missouri-11-28-2026/event/0600650AA33B730A",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-27T23:10:41.294Z",
+    "from": 32.2
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "Somebody to Love: A Queen Tribute with Bat Out Of Hell: A Meatloaf Tribute",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://oldrockhouse.com/event/somebody-to-love-a-queen-tribute-with-bat-out-of-hell-a-meatloaf-tribute/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "Harbour",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/harbour-28-nov",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "The Hard Promises - A Tribute To Tom Petty with Emily Wallace",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-hard-promises-a-tribute-to-saint-louis-missouri-11-28-2026/event/0600650EBBCCF45A",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-20T19:54:53.843Z",
+    "from": 32.6
+   }
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Sean Canan's Voodoo Players: Voodoo Last Waltz",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/sean-canans-voodoo-players-voodoo-last-saint-louis-missouri-11-28-2026/event/06006515CAFE42EF",
+   "type": "concert",
+   "tickets": {
+    "box": 543,
+    "resale": 0,
+    "checked": "2026-11-27T23:11:04.925Z",
+    "from": 22
+   }
+  },
+  {
+   "venue": "The Factory",
+   "title": "Bill Murray & His Blood Brothers",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/bill-murray-his-blood-brothers-saint-louis-missouri-11-28-2026/event/210064E1C5BE4210",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-27T23:11:24.970Z",
+    "from": 75.3
+   }
   }
  ]
 }
