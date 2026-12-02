@@ -2602,6 +2602,28 @@
     "checked": "2026-11-20T19:55:38.175Z",
     "from": 90.85
    }
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Andy Waggoner & Friends",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://www.thesheldon.org/events/detail/above-and-beyond-the-st-louis-brass-band-in-concert-with-guest-soloist-steven-franklin-principal-trumpet-st-louis-symphony-orchestra-1",
+   "type": "arts"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Tiny Habits",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/tiny-habits-saint-louis-missouri-12-01-2026/event/060064CBDBB43AAA",
+   "type": "concert",
+   "tickets": {
+    "box": 332,
+    "resale": 5,
+    "checked": "2026-11-27T23:11:50.440Z",
+    "from": 22
+   }
   }
  ]
 }
