@@ -2624,6 +2624,88 @@
     "checked": "2026-11-27T23:11:50.440Z",
     "from": 22
    }
+  },
+  {
+   "venue": "The Pageant",
+   "title": "Pouya",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://www.thepageant.com/event/pouya-120226/",
+   "type": "concert"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Pittsburgh Penguins",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-pittsburgh-penguins-saint-louis-missouri-12-02-2026/event/060064EECE341BA3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-20T19:56:41.633Z",
+    "from": 71.4
+   }
+  },
+  {
+   "venue": "Energizer Park",
+   "title": "Los Angeles Football Club at St. Louis City SC: Western Conference Round One (Home Game 2)",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.energizerpark.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billiken Mens Basketball vs. Arkansas-Pine Bluff Golden Lions",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billiken-mens-basketball-vs-saint-louis-missouri-12-02-2026/event/0600653E3758F8F8",
+   "type": "sports"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "twen",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/86807496/twen-stlouis-blueberry-hill-duck-room",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "Daisy Grenade",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/daisy-grenade-02-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Stifel Theatre",
+   "title": "Leslie Odom, Jr. The Christmas Tour 2026",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/leslie-odom-jr-the-christmas-tour-saint-louis-missouri-12-02-2026/event/060064AD9C09D638",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "Pouya - The Foreverglades Tour",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/pouya-the-foreverglades-tour-saint-louis-missouri-12-02-2026/event/060064C8D96FEAF7",
+   "type": "concert",
+   "tickets": {
+    "box": 105,
+    "resale": 60,
+    "checked": "2026-11-27T23:13:33.359Z",
+    "from": 35
+   }
   }
  ]
 }
