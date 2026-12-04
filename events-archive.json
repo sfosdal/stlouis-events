@@ -2706,6 +2706,69 @@
     "checked": "2026-11-27T23:13:33.359Z",
     "from": 35
    }
+  },
+  {
+   "venue": "The Dome at America's Center",
+   "title": "Gateway Dirt Nationals - 3 Day Pass",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.ticketmaster.com/gateway-dirt-nationals-3-day-pass-saint-louis-missouri-12-03-2026/event/06006382004A8300"
+  },
+  {
+   "venue": "The Dome at America's Center",
+   "title": "Gateway Dirt Nationals Thursday",
+   "date": "2026-12-03",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/gateway-dirt-nationals-thursday-saint-louis-missouri-12-03-2026/event/06006382BFA2C570",
+   "type": "sports"
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Sam Barber - The American Route Tour",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sam-barber-the-american-route-tour-saint-louis-missouri-12-03-2026/event/06006477AAD1ABC1",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Sold Out - Los Lobos",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://www.thesheldon.org/events/detail/los-lobos",
+   "type": "arts"
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "The Gringos",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://oldrockhouse.com/event/the-gringos/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "Beth Bombara",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/beth-bombara-03-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Eddie 9V",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/eddie-9v-saint-louis-missouri-12-03-2026/event/060064EFA4F8DD5E",
+   "type": "concert"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "Hardy Band",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/hardy-band-tickets-2004915686790?aff=oddtdtcreator",
+   "type": "concert"
   }
  ]
 }
