@@ -2769,6 +2769,128 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/hardy-band-tickets-2004915686790?aff=oddtdtcreator",
    "type": "concert"
+  },
+  {
+   "venue": "The Dome at America's Center",
+   "title": "Gateway Dirt Nationals - 2 Day Pass",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/gateway-dirt-nationals-2-day-pass-saint-louis-missouri-12-04-2026/event/06006491B090CD46",
+   "type": "sports",
+   "tickets": {
+    "box": 107,
+    "resale": 0,
+    "checked": "2026-12-02T21:03:27.795Z",
+    "from": 91
+   }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Mannheim Steamroller Christmas",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.fabulousfox.com/events/detail/mannheim-steamroller",
+   "type": "arts"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "All Out HRC STL",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.thepageant.com/event/all-out-hrc-stl-120426/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Dome at America's Center",
+   "title": "Gateway Dirt Nationals Friday",
+   "date": "2026-12-04",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/gateway-dirt-nationals-friday-saint-louis-missouri-12-04-2026/event/06006382FEB87C0C",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T21:03:48.046Z",
+    "from": 59.63
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "PHILLIPALOOZA 2026: Night 1",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "url": "https://oldrockhouse.com/event/phillipalooza-2026-night-1/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Chicago Blackhawks",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-chicago-blackhawks-saint-louis-missouri-12-04-2026/event/060064EECE3A1BCA",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NHLN",
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:45:00.815Z",
+    "from": 44.03
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Stifel Theatre",
+   "title": "93.7 The Bull's Santa Jam",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/937-the-bulls-santa-jam-saint-louis-missouri-12-04-2026/event/060065487EE739DD",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Janet Evra with Bria Skonberg",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.thesheldon.org/events/detail/janet-evra-with-bria-skonberg",
+   "type": "arts"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "evereverever, Middle Class Fashion & Meatus",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/evereverever-middle-class-fashion-meatus-04-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Anthony Gomes \"Praise The Loud\" 2026 World Tour",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/anthony-gomes-praise-the-loud-2026-saint-louis-missouri-12-04-2026/event/06006512D2DE5F86",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:45:41.208Z",
+    "from": 41.74
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Red Flag",
+   "title": "I Love R&B",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://www.redflagstl.com/shows/i-love-r-b-party-04-dec",
+   "type": "concert"
   }
  ]
 }
