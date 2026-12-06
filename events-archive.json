@@ -2885,6 +2885,116 @@
    "time": "21:00",
    "url": "https://www.redflagstl.com/shows/i-love-r-b-party-04-dec",
    "type": "concert"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Distant Worlds: music from Final Fantasy",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.fabulousfox.com/events/detail/final-fantasy",
+   "type": "arts"
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billikens Women's Basketball vs. University of Arkansas Pine Bluff Golden Lions",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billikens-womens-basketball-vs-saint-louis-missouri-12-05-2026/event/0600654C3D9F0CED",
+   "type": "sports"
+  },
+  {
+   "venue": "The Dome at America's Center",
+   "title": "Gateway Dirt Nationals Saturday",
+   "date": "2026-12-05",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/gateway-dirt-nationals-saturday-saint-louis-missouri-12-05-2026/event/06006382FF3D7EA4",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T21:05:48.991Z",
+    "from": 76.32
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "PHILLIPALOOZA 2026: Night 2",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://oldrockhouse.com/event/phillipalooza-2026-night-2/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Sold Out! Robby Hoffman",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.thesheldon.org/events/detail/robby-hoffman-live-on-tour",
+   "type": "arts"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "Love In The Club",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://blueberryhill.com/event/love-in-the-club/",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "120 Minutes Presents : A Tribute To The Cure",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/120-minutes-presents-a-tribute-to-the-cure-05-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Hawthorn",
+   "title": "Lupita Infante",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.thehawthornstl.com/tickets/lupita-infante",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "Raven: Second To None Live - Cancelled",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/raven-second-to-none-live-cancelled-saint-louis-missouri-12-05-2026/event/060064F7D8A32B51",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:47:14.047Z"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Matisyahu - Festival of Lights",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/matisyahu-festival-of-lights-saint-louis-missouri-12-05-2026/event/06006529978E746C",
+   "type": "concert",
+   "tickets": {
+    "box": 492,
+    "resale": 5,
+    "checked": "2026-12-04T23:47:04.411Z",
+    "from": 29.75
+   }
+  },
+  {
+   "venue": "River City Casino",
+   "title": "Dean Z",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dean-z-saint-louis-missouri-12-05-2026/event/060064BBD6CBC67B",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:47:24.551Z",
+    "from": 55.18
+   }
   }
  ]
 }
