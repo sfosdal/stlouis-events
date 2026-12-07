@@ -2995,6 +2995,81 @@
     "checked": "2026-12-04T23:47:24.551Z",
     "from": 55.18
    }
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billiken Mens Basketball vs. Southeast Missouri State Mens Basketball",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billiken-mens-basketball-vs-saint-louis-missouri-12-06-2026/event/0600653E375DF8FA",
+   "type": "sports"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Christmas with the Petersens",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.thesheldon.org/events/detail/christmas-with-the-petersens",
+   "type": "arts"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Nashville Predators",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-nashville-predators-saint-louis-missouri-12-06-2026/event/060064EECE401BCD",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN+",
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:48:24.684Z",
+    "from": 27.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Red Flag",
+   "title": "Hosted by LT Johnson, Co-hosted by Ja Ja, Music by Stuart Allen",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.redflagstl.com/shows/go-hard-or-go-home-series-hhr-toy-drive-06-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "River City Casino",
+   "title": "Dean Z",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dean-z-saint-louis-missouri-12-06-2026/event/060064BBD6CDC680",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:48:44.732Z",
+    "from": 55.18
+   }
+  },
+  {
+   "venue": "The Factory",
+   "title": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-saint-louis-missouri-12-06-2026/event/210064D5F7186F5E",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:49:04.943Z",
+    "from": 38.85
+   }
   }
  ]
 }
