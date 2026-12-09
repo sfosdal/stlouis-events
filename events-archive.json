@@ -3078,6 +3078,44 @@
    "time": "19:00",
    "url": "https://hstimming.github.io/motelicemachine/#home",
    "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Christmas in the Kitchen",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://www.thesheldon.org/events/detail/christmas-in-the-kitchen",
+   "type": "arts"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Colorado Avalanche",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-colorado-avalanche-saint-louis-missouri-12-08-2026/event/060064EECE451BDA",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+",
+     "HULU",
+     "Disney+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T23:53:00.073Z",
+    "from": 25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "AURORAWAVE",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/85313072/",
+   "type": "concert"
   }
  ]
 }
