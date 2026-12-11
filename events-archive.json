@@ -3124,6 +3124,53 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/49379180/mike-cooley-stlouis-blueberry-hill-duck-room",
    "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "It's a Holly Jazzy Christmas",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.thesheldon.org/events/detail/it-s-a-holly-jazzy-christmas-shc11dec25-2",
+   "type": "arts"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "Atsuko Okatsuka: The Big Bowl Tour",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atsuko-okatsuka-the-big-bowl-tour-saint-louis-missouri-12-10-2026/event/06006507C58BC90C",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:36:09.977Z",
+    "from": 60.45
+   }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Lindsey Stirling - The Snow Waltz Tour",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "Arkansauce with special guest Justin Rose Quartet",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://oldrockhouse.com/event/arkansauce-with-special-guest-justin-rose-quartet/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "Babe Haven",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/48592785/",
+   "type": "concert"
   }
  ]
 }
