@@ -3171,6 +3171,90 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/48592785/",
    "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Pianist Peter Noonan - 2 Big Nights!",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://www.thesheldon.org/events/detail/peter-noonan",
+   "type": "arts"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "The Fabulous Function Of MR. Fox",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://blueberryhill.com/event/the-fabulous-function-of-r-fox/",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Flag",
+   "title": "Buckshot",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.redflagstl.com/shows/freaky-p-s-birthday-bash-11-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Factory",
+   "title": "Mitchell Tenpenny",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/mitchell-tenpenny-saint-louis-missouri-12-11-2026/event/21006545BE081B13",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:33:34.041Z",
+    "from": 20.85
+   }
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "Rachel is Kozi",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://oldrockhouse.com/event/rachel-is-kozi/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "JigJam",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/jigjam-11-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "Dimefest 2026 featuing Cemetery Gatez: a Tribute to Pantera",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dimefest-2026-featuing-cemetery-gatez-a-saint-louis-missouri-12-11-2026/event/0600654FF40221CE",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-08T18:57:08.759Z",
+   "tickets": {
+    "box": 1925,
+    "resale": 0,
+    "checked": "2026-12-07T01:17:44.496Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Magic Man - The Music of Heart",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/magic-man-the-music-of-heart-saint-louis-missouri-12-11-2026/event/06006542B551E17E",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:34:04.725Z",
+    "from": 26.8
+   }
   }
  ]
 }
