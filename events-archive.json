@@ -3370,6 +3370,90 @@
    "type": "concert",
    "status": "cancelled",
    "statusSince": "2026-10-27T17:19:02.372Z"
+  },
+  {
+   "venue": "The Dome at America's Center",
+   "title": "Missouri Bridal & Wedding Expo",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://explorestlouis.com/event/missouri-bridal-wedding-expo/",
+   "type": "sports"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "A Great Day: A Celebration of Life for David Surkamp",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.thepageant.com/event/david-surkamp-121326/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Tribute Masters Live - The Ultimate Tribute Experience",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "url": "https://www.thesheldon.org/events/detail/tribute-masters-live-the-ultimate-tribute-experience",
+   "type": "arts"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Tampa Bay Lightning",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-tampa-bay-saint-louis-missouri-12-13-2026/event/060064EECE4D1BF3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN+",
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:12:55.981Z",
+    "from": 29.52
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Love Actually in Concert",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "Colour Revolt",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/colour-revolt-13-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Flag",
+   "title": "Bobby Nsenga",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.redflagstl.com/shows/a-bobby-nsenga-experience-feat-bobby-nsenga-13-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "Dexter and The Moonrocks",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dexter-and-the-moonrocks-saint-louis-missouri-12-13-2026/event/060064C2B3BFA146",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:13:16.101Z",
+    "from": 142.8
+   }
   }
  ]
 }
