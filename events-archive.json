@@ -3462,6 +3462,50 @@
    "time": "19:00",
    "url": "https://blueberryhill.com/event/guilt-trip/",
    "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Lola Kristine: Home for the Holidays",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.thesheldon.org/events/detail/lola-kristine-home-for-the-holidays",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Flag",
+   "title": "Sips & Sparks - a Speed Dating Event",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.redflagstl.com/shows/sips-sparks-a-speed-dating-event-15-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. Winnipeg Jets",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-winnipeg-jets-saint-louis-missouri-12-15-2026/event/060064EECE531C0F",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:11:33.194Z",
+    "from": 50.8
+   }
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billiken Mens Basketball vs. Florida A&M Rattlers Mens Basketball",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billiken-mens-basketball-vs-saint-louis-missouri-12-15-2026/event/0600653E3769F902",
+   "type": "sports"
   }
  ]
 }
