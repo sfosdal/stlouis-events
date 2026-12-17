@@ -3506,6 +3506,46 @@
    "time": "19:00:00",
    "url": "https://www.ticketmaster.com/saint-louis-billiken-mens-basketball-vs-saint-louis-missouri-12-15-2026/event/0600653E3769F902",
    "type": "sports"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Lola Kristine: Home for the Holidays",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://www.thesheldon.org/events/detail/lola-kristine-home-for-the-holidays-1",
+   "type": "arts"
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billikens Women's Basketball vs. Ohio University Bobcats Women's Basketball",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billikens-womens-basketball-vs-saint-louis-missouri-12-16-2026/event/0600654C3DA40CF6",
+   "type": "sports"
+  },
+  {
+   "venue": "The Factory",
+   "title": "Rene Vaca & That Mexican OT",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/rene-vaca-that-mexican-ot-saint-louis-missouri-12-16-2026/event/2100652D18A87965",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-12-16T18:57:23.554Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:19:08.042Z",
+    "from": 34.05
+   }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Straight No Chaser",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://thevirginia.org/",
+   "type": "concert"
   }
  ]
 }
