@@ -3546,6 +3546,66 @@
    "time": "19:30:00",
    "url": "https://thevirginia.org/",
    "type": "concert"
+  },
+  {
+   "venue": "Family Arena",
+   "title": "Country & Christmas - Gatlin Brothers Farewell Tour with Crystal Gayle",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/country-christmas-gatlin-brothers-farewell-tour-saint-charles-missouri-12-17-2026/event/060064B6EEA240DF",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:26:10.232Z",
+    "from": 56.8
+   }
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Jason Robert Brown",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.thesheldon.org/events/detail/jason-robert-brown",
+   "type": "arts"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Hip Hop Nutcracker (Touring)",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "Radical Serf",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://events.ticketleap.com/tickets/justin-ra/radical-serf-jesus-christ-supercar",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "Friendship & Charlotte Cornfield",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/friendship-charlotte-cornfield-17-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "El Monstero - a Tribute To Pink Floyd",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/el-monstero-a-tribute-to-pink-saint-louis-missouri-12-17-2026/event/06006536AE21C363",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:26:30.447Z",
+    "from": 41.75
+   }
   }
  ]
 }
