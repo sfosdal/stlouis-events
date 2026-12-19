@@ -3606,6 +3606,110 @@
     "checked": "2026-12-15T07:26:30.447Z",
     "from": 41.75
    }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.fabulousfox.com/events/detail/cirque-dreams-holidaze",
+   "type": "arts"
+  },
+  {
+   "venue": "Family Arena",
+   "title": "4&20: A Tribute to Crosby, Stills, Nash and Young",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/420-a-tribute-to-crosby-stills-saint-charles-missouri-12-18-2026/event/06006558E4B0EC96",
+   "type": "concert",
+   "tickets": {
+    "box": 29740,
+    "resale": 0,
+    "checked": "2026-12-15T07:46:43.100Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Red Flag",
+   "title": "Blame the Internet",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.redflagstl.com/shows/annual-gnarly-xmas-show-18-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "Ricky Skaggs & Kentucky Thunder Christmas",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.thesheldon.org/events/detail/ricky-skaggs-kentucky-thunder-christmas",
+   "type": "arts"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "Blackwater ’64",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/49395313/",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "WW3: A Christmas Celebration",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/ww3-a-christmas-celebration-18-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "El Monstero - a Tribute To Pink Floyd",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/el-monstero-a-tribute-to-pink-saint-louis-missouri-12-18-2026/event/06006536AE26C36C",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T23:06:19.154Z",
+    "from": 83.48
+   }
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "The Funky Butt Brass Band",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-funky-butt-brass-band-saint-louis-missouri-12-18-2026/event/0600654ED868D070",
+   "type": "concert",
+   "tickets": {
+    "box": 175,
+    "resale": 0,
+    "checked": "2026-12-12T17:46:55.884Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "The Factory",
+   "title": "Stella Lefty",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/stella-lefty-saint-louis-missouri-12-18-2026/event/21006522B5234211",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:47:43.576Z",
+    "from": 46.1
+   }
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "The Taylor Party: Taylor Swift Night",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://oldrockhouse.com/event/the-taylor-party-taylor-swift-night/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
   }
  ]
 }
