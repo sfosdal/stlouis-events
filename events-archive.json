@@ -3710,6 +3710,103 @@
    "time": "20:30",
    "url": "https://oldrockhouse.com/event/the-taylor-party-taylor-swift-night/old-rock-house/st.-louis-missouri/",
    "type": "concert"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "url": "https://www.fabulousfox.com/events/detail/cirque-dreams-holidaze",
+   "type": "arts"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "The Funky Butt Brass Band",
+   "date": "2026-12-19",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/the-funky-butt-brass-band-saint-louis-missouri-12-19-2026/event/0600654EDA1BD30E",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 22,
+    "checked": "2026-12-15T23:53:30.451Z",
+    "from": 20
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Red Flag",
+   "title": "BRUTALLICA",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://www.redflagstl.com/shows/brutallica-19-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Hawthorn",
+   "title": "Project B2FLY Fashion Show",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://www.thehawthornstl.com/tickets/projectb2fly",
+   "type": "concert"
+  },
+  {
+   "venue": "Off Broadway",
+   "title": "Kris Kringle & The Jolly Jingles",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.offbroadwaystl.com/shows/kris-kringle-the-jolly-jingles-19-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "The Hirelings",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/77995833/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "El Monstero - a Tribute To Pink Floyd",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/el-monstero-a-tribute-to-pink-saint-louis-missouri-12-19-2026/event/06006536AE2BC376",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:32:32.676Z",
+    "from": 44.58
+   }
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "The Funky Butt Brass Band",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-funky-butt-brass-band-saint-louis-missouri-12-19-2026/event/0600654EDDC7D7B2",
+   "type": "concert",
+   "tickets": {
+    "box": 94,
+    "resale": 0,
+    "checked": "2026-12-19T00:32:34.900Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "The Factory",
+   "title": "An Intimate Evening With Jon Pardi",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/an-intimate-evening-with-jon-pardi-saint-louis-missouri-12-19-2026/event/2100651630D17852",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:32:54.986Z",
+    "from": 299.32
+   }
   }
  ]
 }
