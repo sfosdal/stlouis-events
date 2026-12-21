@@ -3807,6 +3807,103 @@
     "checked": "2026-12-19T00:32:54.986Z",
     "from": 299.32
    }
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "McBride Homes Braggin’ Rights Game",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.enterprisecenter.com/events/detail/mcbride-homes-braggin-rights-game-5",
+   "type": "concert"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "url": "https://www.fabulousfox.com/events/detail/fox-nutcracker",
+   "type": "arts"
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billiken Mens Basketball vs. Jackson State University Basketball",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billiken-mens-basketball-vs-saint-louis-missouri-12-20-2026/event/0600653E376FF911",
+   "type": "sports"
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "The Funky Butt Brass Band",
+   "date": "2026-12-20",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/the-funky-butt-brass-band-saint-louis-missouri-12-20-2026/event/0600654EDF61DA3E",
+   "type": "concert",
+   "tickets": {
+    "box": 21,
+    "resale": 6,
+    "checked": "2026-12-20T20:48:17.687Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Family Arena",
+   "title": "St. Louis Ambush vs San Diego Sockers",
+   "date": "2026-12-20",
+   "time": "15:05:00",
+   "url": "https://www.ticketmaster.com/st-louis-ambush-vs-san-diego-saint-charles-missouri-12-20-2026/event/0600654A453FAD41",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:48:37.842Z",
+    "from": 37.05
+   }
+  },
+  {
+   "venue": "The Sheldon",
+   "title": "A Holiday Tribute to Michael Bublé",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "url": "https://www.thesheldon.org/events/detail/a-holiday-tribute-to-michael-buble-1",
+   "type": "arts"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "Braggin' Rights: Illinois Vs. Mizzou",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/braggin-rights-illinois-vs-mizzou-saint-louis-missouri-12-20-2026/event/0600656B9CA3725E",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:59:28.176Z",
+    "from": 106.13
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Factory",
+   "title": "Grupo Duelo",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/grupo-duelo-saint-louis-missouri-12-20-2026/event/2100654D36B761E5",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:49:18.305Z",
+    "from": 75.3
+   }
   }
  ]
 }
